@@ -1,0 +1,34 @@
+body {background-color:white;}
+
+.div1 {background-color: blue; text-align: center; padding: 40px; color:white;}
+
+.div2 {margin: 30px 20px 40px;}
+
+.div3 {background-color: white;width: 250px;height: 400px;color: black;float:left;}
+
+.otherpages {list-style: none;display: inline-block;}
+
+.div4 {background-color: white;width: 800px;height: 1150px;color: black;float:left; text-align: left;margin-left: 10px}
+
+a:link {color: blue;}
+
+/* visited link */
+a:visited {color: purple;}
+
+/* mouse over link */
+a:hover {color: orange;}
+
+/* selected link */
+a:active {color: red;}
+
+p {font-family: Arial, sans-Serif;}
+
+h1, h2 {font-family: 'Segoe UI', Arial, sans-Serif;}
+
+img {width:500px; height: 400px; padding-left: 105px;}
+
+ul {font-family: Arial, sans-Serif;}
+
+iframe {padding-right: 150px;}
+
+.reference {text-align: center;width: 100%}
